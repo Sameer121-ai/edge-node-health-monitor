@@ -1,0 +1,21 @@
+[
+  {
+    "node_id": "NODE-TX-001",
+    "site_name": "Addison-TX-Edge-01",
+    "region": "North America",
+    "device_type": "DWDM Terminal",
+    "model": "Cisco NCS 2006",
+    "ip_address": "192.168.1.1",
+    "engineer": "Mohammad Sameeruddin",
+    "status": "Online",
+    "cpu_usage": 0.0,
+    "memory_usage": 0.0,
+    "port_utilization": 0.0,
+    "power_consumption": 0.0,
+    "temperature": 0.0,
+    "alarms": [],
+    "uptime_days": 0,
+    "created_date": "2026-04-05 15:57",
+    "last_updated": "2026-04-05 15:57"
+  }
+]
